@@ -1,0 +1,38 @@
+body {
+    scroll-behavior: smooth;
+}
+
+.banner {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://img.freepik.com/free-vector/abstract-geometric-background-with-low-poly-design_1048-8354.jpg?semt=ais_hybrid&w=740&q=80');
+    background-size: cover;
+    background-position: center;
+    padding-top: 70px;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+}
+
+.section-title {
+    font-weight: bold;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    width: 60px;
+    height: 3px;
+    background: #198754;
+    display: block;
+    margin: 10px auto;
+}
+
+.card {
+    border-left: 5px solid #198754;
+}
